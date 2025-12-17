@@ -1,5 +1,10 @@
 <?php
 session_start();
+
+if (!isset($_SESSION['role'])) {
+    header("Location: ../../pages/anu_mas/login.php");
+    exit();
+}
 include "../../../config/connection.php";
 
 
